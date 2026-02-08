@@ -1,0 +1,181 @@
+/* ===== RESET & BASE STYLES ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+}
+
+/* ===== HEADER (Flexbox Example 1) ===== */
+header {
+    background: linear-gradient(to right, #4a6fa5, #2e4a76);
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* ===== NAVIGATION (Flexbox Example 2) ===== */
+nav {
+    background-color: #fff;
+    padding: 1rem 2rem;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+nav ul {
+    display: flex; /* FLEXBOX ACTIVATED! */
+    justify-content: center;
+    list-style: none;
+    gap: 3rem; /* Space between items */
+    flex-wrap: wrap; /* Responsive: wraps on small screens */
+}
+
+nav a {
+    text-decoration: none;
+    color: #2e4a76;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #2e4a76;
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* ===== MAIN CONTENT AREA (Flexbox Example 3) ===== */
+main {
+    display: flex; /* FLEXBOX LAYOUT */
+    flex-wrap: wrap; /* Allows wrapping */
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Flexbox child 1: Article takes 60% */
+article {
+    flex: 3; /* Takes 3 parts of available space */
+    min-width: 300px;
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Flexbox child 2: Section takes 40% */
+section {
+    flex: 2; /* Takes 2 parts of available space */
+    min-width: 300px;
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Flexbox child 3: Aside takes 100% on small screens */
+aside {
+    flex: 1 1 100%; /* Full width, but can shrink */
+    background: #eef2f7;
+    padding: 1.5rem;
+    border-radius: 10px;
+    border-left: 5px solid #4a6fa5;
+    margin-top: 1rem;
+}
+
+/* ===== SKILLS FLEXBOX GRID ===== */
+.skills {
+    display: flex; /* FLEXBOX GRID */
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.skill-item {
+    background: linear-gradient(to right, #4a6fa5, #2e4a76);
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 25px;
+    font-weight: 500;
+    flex: 1; /* Equal width items */
+    min-width: 120px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.skill-item:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(46, 74, 118, 0.3);
+}
+
+/* ===== FOOTER (Flexbox Example 4) ===== */
+footer {
+    background-color: #2e4a76;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 3rem;
+    display: flex; /* FLEXBOX FOR FOOTER CONTENT */
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+/* ===== TYPOGRAPHY & ICONS ===== */
+h1, h2, h3 {
+    color: #2e4a76;
+    margin-bottom: 1rem;
+}
+
+h2 {
+    border-bottom: 3px solid #4a6fa5;
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+code {
+    background-color: #f0f4f8;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    font-family: 'Courier New', monospace;
+    color: #d63384;
+}
+
+.fas {
+    margin-right: 0.5rem;
+    color: #4a6fa5;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column; /* Stack on mobile */
+    }
+    
+    nav ul {
+        gap: 1rem; /* Less space on mobile */
+    }
+    
+    header h1 {
+        font-size: 2rem;
+    }
+}
